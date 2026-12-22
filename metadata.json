@@ -1,0 +1,6 @@
+{
+  "name": "StockLab — Optimisation de Stock",
+  "description": "Atelier interactif d'optimisation mathématique des stocks : modèles EOQ, ruptures, EPQ, remises quantitatives, point de commande et demande stochastique, solveurs numériques comparés, suite de tests et benchmark minimisation/maximisation sur 10 000 produits (train/test, accuracy, matrices de confusion).",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
